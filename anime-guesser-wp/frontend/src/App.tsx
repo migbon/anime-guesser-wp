@@ -1,15 +1,7 @@
 import React, { useEffect, useState } from 'react';
-import {
-  Disc3,
-  Gamepad2,
-  Image,
-  Music,
-  Sparkles,
-  Type,
-  Users,
-  UserSquare2,
-} from 'lucide-react';
+import { Gamepad2, Sparkles, Users } from 'lucide-react';
 import { AutocompleteInput } from './components/AutocompleteInput';
+import { SinglePlayerHub } from './components/singleplayer/SinglePlayerHub';
 import { getBundledFallbackCatalog, loadFallbackCatalog } from './services/catalog';
 import type {
   AnimeEntry,
@@ -22,41 +14,10 @@ interface AppProps {
   config: WpPluginConfig;
 }
 
-const SINGLE_PLAYER_MODES = [
-  {
-    id: 'images',
-    title: 'Immagini Progressive',
-    desc: 'Indovina da un frame/poster che diventa più nitido ad ogni tentativo.',
-    icon: Image,
-  },
-  {
-    id: 'characters',
-    title: 'Personaggi',
-    desc: 'Riconosci la serie partendo da uno o più personaggi.',
-    icon: UserSquare2,
-  },
-  {
-    id: 'ending',
-    title: 'Ending Audio',
-    desc: 'Ascolta la sigla finale e trova l’anime corrispondente.',
-    icon: Disc3,
-  },
-  {
-    id: 'opening',
-    title: 'Opening Audio',
-    desc: 'Ascolta la sigla iniziale e rispondi più veloce che puoi.',
-    icon: Music,
-  },
-  {
-    id: 'aniguesser',
-    title: 'Solo Nome (Aniguesser)',
-    desc: 'Indizi tabellari Wordle (anno, studio, generi, score, episodi).',
-    icon: Type,
-  },
-];
-
 export const App: React.FC<AppProps> = ({ config }) => {
-  const [activeTab, setActiveTab] = useState<AppSectionMode>(config.defaultMode || 'hub');
+  const [activeTab, setActiveTab] = useState<AppSectionMode>(
+    config.defaultMode === 'hub' ? 'single' : config.defaultMode
+  );
   const [catalog, setCatalog] = useState<AnimeEntry[]>(() => getBundledFallbackCatalog());
   const [selectedResult, setSelectedResult] = useState<AnimeSearchResult | null>(null);
 
@@ -82,7 +43,7 @@ export const App: React.FC<AppProps> = ({ config }) => {
           <div>
             <h2 className="agwp-title">ANIME GUESSER WP</h2>
             <p className="agwp-subtitle">
-              Fase 1 attiva — Shortcode WordPress + Autocomplete Multi-Titolo &amp; Alias
+              Fase 2 attiva — Single Player (5 modalità) + Autocomplete Multi-Titolo
             </p>
           </div>
         </div>
@@ -101,14 +62,6 @@ export const App: React.FC<AppProps> = ({ config }) => {
       <nav className="agwp-nav" aria-label="Modalità di gioco">
         <button
           type="button"
-          className={`agwp-tab ${activeTab === 'hub' ? 'is-active' : ''}`}
-          onClick={() => setActiveTab('hub')}
-        >
-          <Sparkles size={16} />
-          Test Autocomplete (Fase 1)
-        </button>
-        <button
-          type="button"
           className={`agwp-tab ${activeTab === 'single' ? 'is-active' : ''}`}
           onClick={() => setActiveTab('single')}
         >
@@ -122,6 +75,14 @@ export const App: React.FC<AppProps> = ({ config }) => {
         >
           <Users size={16} />
           Multiplayer (Max 8)
+        </button>
+        <button
+          type="button"
+          className={`agwp-tab ${activeTab === 'hub' ? 'is-active' : ''}`}
+          onClick={() => setActiveTab('hub')}
+        >
+          <Sparkles size={16} />
+          Test Autocomplete
         </button>
       </nav>
 
@@ -213,25 +174,11 @@ export const App: React.FC<AppProps> = ({ config }) => {
       )}
 
       {activeTab === 'single' && (
-        <section className="agwp-panel">
-          <h3 className="agwp-panel-title">Single Player — Prossima Fase (Fase 2)</h3>
-          <p className="agwp-panel-desc">
-            Qui verranno attivate le 5 modalità di sfida ispirate ad Aniguesser e Guess the
-            Anime, tutte collegate allo stesso componente Autocomplete:
-          </p>
-          <div className="agwp-grid-modes">
-            {SINGLE_PLAYER_MODES.map((mode) => {
-              const Icon = mode.icon;
-              return (
-                <div key={mode.id} className="agwp-mode-card">
-                  <Icon size={20} color="#38bdf8" />
-                  <h4>{mode.title}</h4>
-                  <p>{mode.desc}</p>
-                </div>
-              );
-            })}
-          </div>
-        </section>
+        <SinglePlayerHub
+          catalog={catalog}
+          onCatalogExpand={setCatalog}
+          dataSourceMode={config.dataSourceMode}
+        />
       )}
 
       {activeTab === 'multi' && (

@@ -154,3 +154,127 @@ export async function searchAniListAnime(
   const mediaList = payload.data?.Page?.media ?? [];
   return mediaList.map(mapAniListMedia);
 }
+
+const ANIME_BY_ID_QUERY = `
+query GetAnimeById($id: Int) {
+  Media(id: $id, type: ANIME) {
+    id
+    idMal
+    title {
+      english
+      romaji
+      native
+    }
+    synonyms
+    season
+    seasonYear
+    episodes
+    format
+    genres
+    averageScore
+    coverImage {
+      large
+      medium
+    }
+    bannerImage
+    studios(isMain: true) {
+      nodes {
+        name
+      }
+    }
+    characters(sort: [ROLE, FAVOURITES_DESC], perPage: 6) {
+      edges {
+        role
+        node {
+          name {
+            full
+            native
+          }
+          image {
+            large
+          }
+        }
+      }
+    }
+  }
+}
+`;
+
+const detailsCache = new Map<number, AnimeEntry>();
+
+/**
+ * Recupera immagini, banner e ritratti dei personaggi da AniList dato l'ID.
+ */
+export async function fetchAniListAnimeById(
+  id: number,
+  signal?: AbortSignal
+): Promise<AnimeEntry | null> {
+  const cached = detailsCache.get(id);
+  if (cached) {
+    return cached;
+  }
+
+  const response = await fetch(ANILIST_ENDPOINT, {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+      Accept: 'application/json',
+    },
+    body: JSON.stringify({
+      query: ANIME_BY_ID_QUERY,
+      variables: { id },
+    }),
+    signal,
+  });
+
+  if (!response.ok) {
+    throw new Error(`AniList HTTP ${response.status}`);
+  }
+
+  const payload = (await response.json()) as {
+    data?: { Media?: AniListMediaNode | null };
+  };
+
+  if (!payload.data?.Media) {
+    return null;
+  }
+
+  const mapped = mapAniListMedia(payload.data.Media);
+  detailsCache.set(id, mapped);
+  return mapped;
+}
+
+/**
+ * Arricchisce un AnimeEntry locale con cover/banner/personaggi live da AniList preservando i sinonimi locali.
+ */
+export async function enrichAnimeEntry(
+  entry: AnimeEntry,
+  allowRemote: boolean,
+  signal?: AbortSignal
+): Promise<AnimeEntry> {
+  if (!allowRemote) {
+    return entry;
+  }
+  if (entry.coverImage && entry.characters?.some((c) => Boolean(c.image))) {
+    return entry;
+  }
+
+  try {
+    const remote = await fetchAniListAnimeById(entry.id, signal);
+    if (!remote) {
+      return entry;
+    }
+
+    return {
+      ...remote,
+      synonyms: Array.from(new Set([...(entry.synonyms ?? []), ...(remote.synonyms ?? [])])),
+      themes: entry.themes ?? remote.themes,
+      characters:
+        remote.characters && remote.characters.length > 0
+          ? remote.characters
+          : entry.characters,
+    };
+  } catch {
+    return entry;
+  }
+}
