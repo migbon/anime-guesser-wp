@@ -1013,3 +1013,182 @@
   border: 1px solid rgba(239, 68, 68, 0.5);
   color: #fecaca;
 }
+
+/* ==========================================================================
+ * Fase 3 — Multiplayer Lobby, Match & Leaderboard
+ * ========================================================================== */
+
+.agwp-lobby-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--agwp-border);
+}
+
+.agwp-lobby-code {
+  margin: 6px 0 0;
+  font-size: 1.5rem;
+  letter-spacing: 0.08em;
+  color: var(--agwp-cyan);
+}
+
+.agwp-lobby-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.agwp-lobby-box {
+  background: #0a0f1c;
+  border: 1px solid var(--agwp-border);
+  border-radius: 14px;
+  padding: 16px;
+}
+
+.agwp-lobby-box-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+  font-size: 0.94rem;
+  margin-bottom: 12px;
+}
+
+.agwp-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.82rem;
+  color: var(--agwp-muted);
+}
+
+.agwp-field input[type='text'],
+.agwp-field select {
+  width: 100%;
+  height: 40px;
+  padding: 0 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  background: var(--agwp-surface);
+  color: var(--agwp-text);
+  font-size: 0.9rem;
+}
+
+.agwp-settings-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.agwp-player-slots {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.agwp-player-slot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 11px;
+  border-radius: 9px;
+  background: var(--agwp-surface-2);
+  border: 1px solid var(--agwp-border);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.agwp-player-slot.is-empty {
+  background: rgba(15, 23, 42, 0.45);
+  border-style: dashed;
+  color: #64748b;
+  font-weight: 500;
+}
+
+.agwp-player-slot.is-me {
+  border-color: rgba(56, 189, 248, 0.55);
+}
+
+.agwp-badge-host {
+  background: rgba(245, 158, 11, 0.16);
+  color: #fcd34d;
+}
+
+.agwp-multi-layout {
+  display: grid;
+  grid-template-columns: 1fr 270px;
+  gap: 16px;
+  align-items: start;
+}
+
+.agwp-timer-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(56, 189, 248, 0.15);
+  border: 1px solid rgba(56, 189, 248, 0.45);
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  color: var(--agwp-cyan);
+}
+
+.agwp-leaderboard-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.agwp-leader-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px;
+  border-radius: 9px;
+  background: var(--agwp-surface-2);
+  border: 1px solid var(--agwp-border);
+  font-size: 0.84rem;
+}
+
+.agwp-leader-row.is-me {
+  border-color: rgba(56, 189, 248, 0.55);
+}
+
+.agwp-leader-row.is-guessed {
+  border-color: rgba(16, 185, 129, 0.55);
+  background: rgba(16, 185, 129, 0.12);
+}
+
+.agwp-leader-rank {
+  font-weight: 800;
+  color: var(--agwp-muted);
+  min-width: 24px;
+}
+
+.agwp-leader-name {
+  flex: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-weight: 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.agwp-leader-score {
+  font-weight: 800;
+  color: var(--agwp-cyan);
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 820px) {
+  .agwp-multi-layout {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,8 +1,10 @@
 import React, { useEffect, useState } from 'react';
 import { Gamepad2, Sparkles, Users } from 'lucide-react';
 import { AutocompleteInput } from './components/AutocompleteInput';
+import { MultiplayerHub } from './components/multiplayer/MultiplayerHub';
 import { SinglePlayerHub } from './components/singleplayer/SinglePlayerHub';
 import { getBundledFallbackCatalog, loadFallbackCatalog } from './services/catalog';
+import { getInviteRoomCodeFromUrl } from './services/socket';
 import type {
   AnimeEntry,
   AnimeSearchResult,
@@ -15,9 +17,12 @@ interface AppProps {
 }
 
 export const App: React.FC<AppProps> = ({ config }) => {
-  const [activeTab, setActiveTab] = useState<AppSectionMode>(
-    config.defaultMode === 'hub' ? 'single' : config.defaultMode
-  );
+  const [activeTab, setActiveTab] = useState<AppSectionMode>(() => {
+    if (getInviteRoomCodeFromUrl()) {
+      return 'multi';
+    }
+    return config.defaultMode === 'hub' ? 'single' : config.defaultMode;
+  });
   const [catalog, setCatalog] = useState<AnimeEntry[]>(() => getBundledFallbackCatalog());
   const [selectedResult, setSelectedResult] = useState<AnimeSearchResult | null>(null);
 
@@ -43,7 +48,7 @@ export const App: React.FC<AppProps> = ({ config }) => {
           <div>
             <h2 className="agwp-title">ANIME GUESSER WP</h2>
             <p className="agwp-subtitle">
-              Fase 2 attiva — Single Player (5 modalità) + Autocomplete Multi-Titolo
+              Single Player (5 modalità) + Multiplayer Real-Time (Max 8) + Autocomplete Multi-Titolo
             </p>
           </div>
         </div>
@@ -182,17 +187,13 @@ export const App: React.FC<AppProps> = ({ config }) => {
       )}
 
       {activeTab === 'multi' && (
-        <section className="agwp-panel">
-          <h3 className="agwp-panel-title">Multiplayer Real-Time — Prossima Fase (Fase 3)</h3>
-          <p className="agwp-panel-desc">
-            Stanze private con codice (es. <code>ANIME-4F2A</code>), limite rigido di{' '}
-            <strong>8 giocatori</strong>, configurazione host (tipo indizi, timer 10s-45s,
-            numero round 5-20) e classifica live via Socket.io.
-          </p>
-          <div className="agwp-pill">
-            Server configurato: <code>{config.socketServerUrl || 'http://localhost:4000'}</code>
-          </div>
-        </section>
+        <MultiplayerHub
+          socketServerUrl={config.socketServerUrl || 'http://localhost:4000'}
+          wpUser={config.wpUser}
+          catalog={catalog}
+          onCatalogExpand={setCatalog}
+          dataSourceMode={config.dataSourceMode}
+        />
       )}
     </div>
   );
