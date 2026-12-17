@@ -1,0 +1,760 @@
+{
+  "version": "0.1.0",
+  "updatedAt": "2026-12-17",
+  "items": [
+    {
+      "id": 101280,
+      "malId": 37430,
+      "titles": {
+        "english": "That Time I Got Reincarnated as a Slime",
+        "romaji": "Tensei shitara Slime Datta Ken",
+        "native": "転生したらスライムだった件"
+      },
+      "synonyms": [
+        "Tensura",
+        "Reborn as a Slime",
+        "Slime Isekai",
+        "TenSura",
+        "Vita da Slime"
+      ],
+      "year": 2018,
+      "season": "FALL",
+      "episodes": 24,
+      "format": "TV",
+      "studios": ["8bit"],
+      "genres": ["Action", "Adventure", "Comedy", "Fantasy"],
+      "averageScore": 80,
+      "characters": [
+        { "name": "Rimuru Tempest", "nativeName": "リムル＝テンペスト", "role": "MAIN" },
+        { "name": "Veldora Tempest", "nativeName": "ヴェルドラ＝テンペスト", "role": "SUPPORTING" }
+      ],
+      "themes": {
+        "openings": [
+          { "slug": "OP1", "title": "Nameless Story", "artist": "Takuma Terashima" }
+        ],
+        "endings": [
+          { "slug": "ED1", "title": "Another colony", "artist": "TRUE" }
+        ]
+      }
+    },
+    {
+      "id": 16498,
+      "malId": 16498,
+      "titles": {
+        "english": "Attack on Titan",
+        "romaji": "Shingeki no Kyojin",
+        "native": "進撃の巨人"
+      },
+      "synonyms": [
+        "AOT",
+        "SnK",
+        "L'attacco dei giganti",
+        "Attack on Titan Season 1"
+      ],
+      "year": 2013,
+      "season": "SPRING",
+      "episodes": 25,
+      "format": "TV",
+      "studios": ["Wit Studio"],
+      "genres": ["Action", "Drama", "Fantasy", "Mystery"],
+      "averageScore": 85,
+      "characters": [
+        { "name": "Eren Yeager", "nativeName": "エレン・イェーガー", "role": "MAIN" },
+        { "name": "Mikasa Ackerman", "nativeName": "ミカサ・アッカーマン", "role": "MAIN" },
+        { "name": "Levi Ackerman", "nativeName": "リヴァイ・アッカーマン", "role": "SUPPORTING" }
+      ],
+      "themes": {
+        "openings": [
+          { "slug": "OP1", "title": "Guren no Yumiya", "artist": "Linked Horizon" }
+        ],
+        "endings": [
+          { "slug": "ED1", "title": "Utsukushiki Zankoku na Sekai", "artist": "Yoko Hikasa" }
+        ]
+      }
+    },
+    {
+      "id": 113415,
+      "malId": 40748,
+      "titles": {
+        "english": "JUJUTSU KAISEN",
+        "romaji": "Jujutsu Kaisen",
+        "native": "呪術廻戦"
+      },
+      "synonyms": [
+        "JJK",
+        "Sorcery Fight"
+      ],
+      "year": 2020,
+      "season": "FALL",
+      "episodes": 24,
+      "format": "TV",
+      "studios": ["MAPPA"],
+      "genres": ["Action", "Drama", "Supernatural"],
+      "averageScore": 85,
+      "characters": [
+        { "name": "Yuji Itadori", "nativeName": "虎杖悠仁", "role": "MAIN" },
+        { "name": "Satoru Gojo", "nativeName": "五条悟", "role": "SUPPORTING" }
+      ],
+      "themes": {
+        "openings": [
+          { "slug": "OP1", "title": "Kaikai Kitan", "artist": "Eve" }
+        ],
+        "endings": [
+          { "slug": "ED1", "title": "LOST IN PARADISE", "artist": "ALI feat. AKLO" }
+        ]
+      }
+    },
+    {
+      "id": 5114,
+      "malId": 5114,
+      "titles": {
+        "english": "Fullmetal Alchemist: Brotherhood",
+        "romaji": "Hagane no Renkinjutsushi: Fullmetal Alchemist",
+        "native": "鋼の錬金術師 FULLMETAL ALCHEMIST"
+      },
+      "synonyms": [
+        "FMAB",
+        "FMA Brotherhood",
+        "Hagaren",
+        "Fullmetal Alchemist 2009"
+      ],
+      "year": 2009,
+      "season": "SPRING",
+      "episodes": 64,
+      "format": "TV",
+      "studios": ["bones"],
+      "genres": ["Action", "Adventure", "Drama", "Fantasy"],
+      "averageScore": 90,
+      "characters": [
+        { "name": "Edward Elric", "nativeName": "エドワード・エルリック", "role": "MAIN" },
+        { "name": "Alphonse Elric", "nativeName": "アルフォンス・エルリック", "role": "MAIN" }
+      ],
+      "themes": {
+        "openings": [
+          { "slug": "OP1", "title": "again", "artist": "YUI" }
+        ],
+        "endings": [
+          { "slug": "ED1", "title": "Uso", "artist": "SID" }
+        ]
+      }
+    },
+    {
+      "id": 101922,
+      "malId": 38000,
+      "titles": {
+        "english": "Demon Slayer: Kimetsu no Yaiba",
+        "romaji": "Kimetsu no Yaiba",
+        "native": "鬼滅の刃"
+      },
+      "synonyms": [
+        "KnY",
+        "Demon Slayer",
+        "Kimetsu"
+      ],
+      "year": 2019,
+      "season": "SPRING",
+      "episodes": 26,
+      "format": "TV",
+      "studios": ["ufotable"],
+      "genres": ["Action", "Adventure", "Drama", "Fantasy", "Supernatural"],
+      "averageScore": 84,
+      "characters": [
+        { "name": "Tanjiro Kamado", "nativeName": "竈門炭治郎", "role": "MAIN" },
+        { "name": "Nezuko Kamado", "nativeName": "竈門禰豆子", "role": "MAIN" }
+      ],
+      "themes": {
+        "openings": [
+          { "slug": "OP1", "title": "Gurenge", "artist": "LiSA" }
+        ],
+        "endings": [
+          { "slug": "ED1", "title": "from the edge", "artist": "FictionJunction feat. LiSA" }
+        ]
+      }
+    },
+    {
+      "id": 21459,
+      "malId": 31964,
+      "titles": {
+        "english": "My Hero Academia",
+        "romaji": "Boku no Hero Academia",
+        "native": "僕のヒーローアカデミア"
+      },
+      "synonyms": [
+        "MHA",
+        "BNHA",
+        "HeroAca"
+      ],
+      "year": 2016,
+      "season": "SPRING",
+      "episodes": 13,
+      "format": "TV",
+      "studios": ["bones"],
+      "genres": ["Action", "Adventure", "Comedy"],
+      "averageScore": 77,
+      "characters": [
+        { "name": "Izuku Midoriya", "nativeName": "緑谷出久", "role": "MAIN" },
+        { "name": "All Might", "nativeName": "オールマイト", "role": "SUPPORTING" }
+      ],
+      "themes": {
+        "openings": [
+          { "slug": "OP1", "title": "THE DAY", "artist": "Porno Graffitti" }
+        ],
+        "endings": [
+          { "slug": "ED1", "title": "HEROES", "artist": "Brian the Sun" }
+        ]
+      }
+    },
+    {
+      "id": 1535,
+      "malId": 1535,
+      "titles": {
+        "english": "Death Note",
+        "romaji": "DEATH NOTE",
+        "native": "デスノート"
+      },
+      "synonyms": ["DN"],
+      "year": 2006,
+      "season": "FALL",
+      "episodes": 37,
+      "format": "TV",
+      "studios": ["MADHOUSE"],
+      "genres": ["Mystery", "Psychological", "Supernatural", "Thriller"],
+      "averageScore": 84,
+      "characters": [
+        { "name": "Light Yagami", "nativeName": "夜神月", "role": "MAIN" },
+        { "name": "L Lawliet", "nativeName": "エル・ローライト", "role": "MAIN" }
+      ],
+      "themes": {
+        "openings": [
+          { "slug": "OP1", "title": "the WORLD", "artist": "NIGHTMARE" }
+        ],
+        "endings": [
+          { "slug": "ED1", "title": "Alumina", "artist": "NIGHTMARE" }
+        ]
+      }
+    },
+    {
+      "id": 9253,
+      "malId": 9253,
+      "titles": {
+        "english": "Steins;Gate",
+        "romaji": "Steins;Gate",
+        "native": "シュタインズ・ゲート"
+      },
+      "synonyms": ["SG", "Steins Gate"],
+      "year": 2011,
+      "season": "SPRING",
+      "episodes": 24,
+      "format": "TV",
+      "studios": ["WHITE FOX"],
+      "genres": ["Drama", "Psychological", "Sci-Fi", "Thriller"],
+      "averageScore": 89,
+      "characters": [
+        { "name": "Rintarou Okabe", "nativeName": "岡部倫太郎", "role": "MAIN" },
+        { "name": "Kurisu Makise", "nativeName": "牧瀬紅莉栖", "role": "MAIN" }
+      ],
+      "themes": {
+        "openings": [
+          { "slug": "OP1", "title": "Hacking to the Gate", "artist": "Kanako Itou" }
+        ],
+        "endings": [
+          { "slug": "ED1", "title": "Toki Tsukasadoru Juuni no Meiyaku", "artist": "Yui Sakakibara" }
+        ]
+      }
+    },
+    {
+      "id": 127230,
+      "malId": 44511,
+      "titles": {
+        "english": "Chainsaw Man",
+        "romaji": "Chainsaw Man",
+        "native": "チェンソーマン"
+      },
+      "synonyms": ["CSM"],
+      "year": 2022,
+      "season": "FALL",
+      "episodes": 12,
+      "format": "TV",
+      "studios": ["MAPPA"],
+      "genres": ["Action", "Drama", "Horror", "Supernatural"],
+      "averageScore": 84,
+      "characters": [
+        { "name": "Denji", "nativeName": "デンジ", "role": "MAIN" },
+        { "name": "Power", "nativeName": "パワー", "role": "MAIN" }
+      ],
+      "themes": {
+        "openings": [
+          { "slug": "OP1", "title": "KICK BACK", "artist": "Kenshi Yonezu" }
+        ],
+        "endings": [
+          { "slug": "ED1", "title": "CHAINSAW BLOOD", "artist": "Vaundy" }
+        ]
+      }
+    },
+    {
+      "id": 154587,
+      "malId": 52991,
+      "titles": {
+        "english": "Frieren: Beyond Journey's End",
+        "romaji": "Sousou no Frieren",
+        "native": "葬送のフリーレン"
+      },
+      "synonyms": ["Frieren", "Sōsō no Frieren"],
+      "year": 2023,
+      "season": "FALL",
+      "episodes": 28,
+      "format": "TV",
+      "studios": ["MADHOUSE"],
+      "genres": ["Adventure", "Drama", "Fantasy"],
+      "averageScore": 91,
+      "characters": [
+        { "name": "Frieren", "nativeName": "フリーレン", "role": "MAIN" },
+        { "name": "Fern", "nativeName": "フェルン", "role": "MAIN" }
+      ],
+      "themes": {
+        "openings": [
+          { "slug": "OP1", "title": "Yuusha", "artist": "YOASOBI" }
+        ],
+        "endings": [
+          { "slug": "ED1", "title": "Anytime Anywhere", "artist": "milet" }
+        ]
+      }
+    },
+    {
+      "id": 151807,
+      "malId": 52299,
+      "titles": {
+        "english": "Solo Leveling",
+        "romaji": "Ore dake Level Up na Ken",
+        "native": "俺だけレベルアップな件"
+      },
+      "synonyms": ["SL", "Na Honjaman Level Up"],
+      "year": 2024,
+      "season": "WINTER",
+      "episodes": 12,
+      "format": "TV",
+      "studios": ["A-1 Pictures"],
+      "genres": ["Action", "Adventure", "Fantasy"],
+      "averageScore": 82,
+      "characters": [
+        { "name": "Sung Jin-Woo", "nativeName": "水篠旬", "role": "MAIN" }
+      ],
+      "themes": {
+        "openings": [
+          { "slug": "OP1", "title": "LEveL", "artist": "SawanoHiroyuki[nZk]:TOMORROW X TOGETHER" }
+        ],
+        "endings": [
+          { "slug": "ED1", "title": "request", "artist": "krage" }
+        ]
+      }
+    },
+    {
+      "id": 11061,
+      "malId": 11061,
+      "titles": {
+        "english": "Hunter x Hunter (2011)",
+        "romaji": "HUNTER×HUNTER (2011)",
+        "native": "HUNTER×HUNTER (2011)"
+      },
+      "synonyms": ["HxH", "Hunter x Hunter", "Hunter Hunter"],
+      "year": 2011,
+      "season": "FALL",
+      "episodes": 148,
+      "format": "TV",
+      "studios": ["MADHOUSE"],
+      "genres": ["Action", "Adventure", "Fantasy"],
+      "averageScore": 89,
+      "characters": [
+        { "name": "Gon Freecss", "nativeName": "ゴン＝フリークス", "role": "MAIN" },
+        { "name": "Killua Zoldyck", "nativeName": "キルア＝ゾルディック", "role": "MAIN" }
+      ],
+      "themes": {
+        "openings": [
+          { "slug": "OP1", "title": "departure!", "artist": "Masatoshi Ono" }
+        ],
+        "endings": [
+          { "slug": "ED1", "title": "Just Awake", "artist": "Fear, and Loathing in Las Vegas" }
+        ]
+      }
+    },
+    {
+      "id": 21,
+      "malId": 21,
+      "titles": {
+        "english": "One Piece",
+        "romaji": "ONE PIECE",
+        "native": "ONE PIECE"
+      },
+      "synonyms": ["OP"],
+      "year": 1999,
+      "season": "FALL",
+      "episodes": null,
+      "format": "TV",
+      "studios": ["Toei Animation"],
+      "genres": ["Action", "Adventure", "Comedy", "Drama", "Fantasy"],
+      "averageScore": 88,
+      "characters": [
+        { "name": "Monkey D. Luffy", "nativeName": "モンキー・D・ルフィ", "role": "MAIN" },
+        { "name": "Roronoa Zoro", "nativeName": "ロロノア・ゾロ", "role": "MAIN" }
+      ],
+      "themes": {
+        "openings": [
+          { "slug": "OP1", "title": "We Are!", "artist": "Hiroshi Kitadani" }
+        ],
+        "endings": [
+          { "slug": "ED1", "title": "memories", "artist": "Maki Otsuki" }
+        ]
+      }
+    },
+    {
+      "id": 1735,
+      "malId": 1735,
+      "titles": {
+        "english": "Naruto: Shippuden",
+        "romaji": "NARUTO: Shippuuden",
+        "native": "ナルト- 疾風伝"
+      },
+      "synonyms": ["Naruto Shippuden", "Shippuden"],
+      "year": 2007,
+      "season": "WINTER",
+      "episodes": 500,
+      "format": "TV",
+      "studios": ["Pierrot"],
+      "genres": ["Action", "Adventure", "Comedy", "Drama", "Fantasy"],
+      "averageScore": 81,
+      "characters": [
+        { "name": "Naruto Uzumaki", "nativeName": "うずまきナルト", "role": "MAIN" },
+        { "name": "Sasuke Uchiha", "nativeName": "うちはサスケ", "role": "MAIN" }
+      ],
+      "themes": {
+        "openings": [
+          { "slug": "OP16", "title": "Silhouette", "artist": "KANA-BOON" }
+        ],
+        "endings": [
+          { "slug": "ED1", "title": "Nagareboshi ~Shooting Star~", "artist": "HOME MADE Kazoku" }
+        ]
+      }
+    },
+    {
+      "id": 30,
+      "malId": 30,
+      "titles": {
+        "english": "Neon Genesis Evangelion",
+        "romaji": "Shin Seiki Evangelion",
+        "native": "新世紀エヴァンゲリオン"
+      },
+      "synonyms": ["NGE", "Eva", "Evangelion"],
+      "year": 1995,
+      "season": "FALL",
+      "episodes": 26,
+      "format": "TV",
+      "studios": ["Gainax", "Tatsunoko Production"],
+      "genres": ["Action", "Drama", "Mecha", "Mystery", "Psychological", "Sci-Fi"],
+      "averageScore": 83,
+      "characters": [
+        { "name": "Shinji Ikari", "nativeName": "碇シンジ", "role": "MAIN" },
+        { "name": "Rei Ayanami", "nativeName": "綾波レイ", "role": "MAIN" }
+      ],
+      "themes": {
+        "openings": [
+          { "slug": "OP1", "title": "A Cruel Angel's Thesis", "artist": "Yoko Takahashi" }
+        ],
+        "endings": [
+          { "slug": "ED1", "title": "FLY ME TO THE MOON", "artist": "CLAIRE" }
+        ]
+      }
+    },
+    {
+      "id": 1575,
+      "malId": 1575,
+      "titles": {
+        "english": "Code Geass: Lelouch of the Rebellion",
+        "romaji": "Code Geass: Hangyaku no Lelouch",
+        "native": "コードギアス 反逆のルルーシュ"
+      },
+      "synonyms": ["Code Geass", "CG", "Lelouch of the Rebellion"],
+      "year": 2006,
+      "season": "FALL",
+      "episodes": 25,
+      "format": "TV",
+      "studios": ["Sunrise"],
+      "genres": ["Action", "Drama", "Mecha", "Sci-Fi", "Thriller"],
+      "averageScore": 85,
+      "characters": [
+        { "name": "Lelouch Lamperouge", "nativeName": "ルルーシュ・ランペルージ", "role": "MAIN" },
+        { "name": "C.C.", "nativeName": "シーツー", "role": "MAIN" }
+      ],
+      "themes": {
+        "openings": [
+          { "slug": "OP1", "title": "COLORS", "artist": "FLOW" }
+        ],
+        "endings": [
+          { "slug": "ED1", "title": "Yuukyou Seishunka", "artist": "ALI PROJECT" }
+        ]
+      }
+    },
+    {
+      "id": 11757,
+      "malId": 11757,
+      "titles": {
+        "english": "Sword Art Online",
+        "romaji": "Sword Art Online",
+        "native": "ソードアート・オンライン"
+      },
+      "synonyms": ["SAO"],
+      "year": 2012,
+      "season": "SUMMER",
+      "episodes": 25,
+      "format": "TV",
+      "studios": ["A-1 Pictures"],
+      "genres": ["Action", "Adventure", "Fantasy", "Romance"],
+      "averageScore": 69,
+      "characters": [
+        { "name": "Kirito", "nativeName": "キリト", "role": "MAIN" },
+        { "name": "Asuna Yuuki", "nativeName": "結城明日奈", "role": "MAIN" }
+      ],
+      "themes": {
+        "openings": [
+          { "slug": "OP1", "title": "crossing field", "artist": "LiSA" }
+        ],
+        "endings": [
+          { "slug": "ED1", "title": "Yume Sekai", "artist": "Haruka Tomatsu" }
+        ]
+      }
+    },
+    {
+      "id": 21507,
+      "malId": 32182,
+      "titles": {
+        "english": "Mob Psycho 100",
+        "romaji": "Mob Psycho 100",
+        "native": "モブサイコ100"
+      },
+      "synonyms": ["MP100", "Mob Psycho"],
+      "year": 2016,
+      "season": "SUMMER",
+      "episodes": 12,
+      "format": "TV",
+      "studios": ["bones"],
+      "genres": ["Action", "Comedy", "Psychological", "Slice of Life", "Supernatural"],
+      "averageScore": 84,
+      "characters": [
+        { "name": "Shigeo Kageyama", "nativeName": "影山茂夫", "role": "MAIN" },
+        { "name": "Arataka Reigen", "nativeName": "霊幻新隆", "role": "MAIN" }
+      ],
+      "themes": {
+        "openings": [
+          { "slug": "OP1", "title": "99", "artist": "MOB CHOIR" }
+        ],
+        "endings": [
+          { "slug": "ED1", "title": "Refrain Boy", "artist": "ALL OFF" }
+        ]
+      }
+    },
+    {
+      "id": 101921,
+      "malId": 37999,
+      "titles": {
+        "english": "Kaguya-sama: Love is War",
+        "romaji": "Kaguya-sama wa Kokurasetai: Tensaitachi no Renai Zunousen",
+        "native": "かぐや様は告らせたい～天才たちの恋愛頭脳戦～"
+      },
+      "synonyms": ["Kaguya-sama", "Love is War", "Kaguya"],
+      "year": 2019,
+      "season": "WINTER",
+      "episodes": 12,
+      "format": "TV",
+      "studios": ["A-1 Pictures"],
+      "genres": ["Comedy", "Psychological", "Romance", "Slice of Life"],
+      "averageScore": 83,
+      "characters": [
+        { "name": "Kaguya Shinomiya", "nativeName": "四宮かぐや", "role": "MAIN" },
+        { "name": "Miyuki Shirogane", "nativeName": "白銀御行", "role": "MAIN" }
+      ],
+      "themes": {
+        "openings": [
+          { "slug": "OP1", "title": "Love Dramatic", "artist": "Masayuki Suzuki feat. Rikka Ihara" }
+        ],
+        "endings": [
+          { "slug": "ED2", "title": "Chikatto Chika Chikaa", "artist": "Konomi Kohara" }
+        ]
+      }
+    },
+    {
+      "id": 150672,
+      "malId": 52034,
+      "titles": {
+        "english": "Oshi No Ko",
+        "romaji": "[Oshi no Ko]",
+        "native": "【推しの子】"
+      },
+      "synonyms": ["Oshi no Ko", "My Star", "OnK"],
+      "year": 2023,
+      "season": "SPRING",
+      "episodes": 11,
+      "format": "TV",
+      "studios": ["Doga Kobo"],
+      "genres": ["Drama", "Mystery", "Psychological", "Supernatural"],
+      "averageScore": 84,
+      "characters": [
+        { "name": "Ai Hoshino", "nativeName": "星野アイ", "role": "MAIN" },
+        { "name": "Aquamarine Hoshino", "nativeName": "星野愛久愛海", "role": "MAIN" }
+      ],
+      "themes": {
+        "openings": [
+          { "slug": "OP1", "title": "Idol", "artist": "YOASOBI" }
+        ],
+        "endings": [
+          { "slug": "ED1", "title": "Mephisto", "artist": "QUEEN BEE" }
+        ]
+      }
+    },
+    {
+      "id": 140960,
+      "malId": 50265,
+      "titles": {
+        "english": "SPY x FAMILY",
+        "romaji": "SPY×FAMILY",
+        "native": "SPY×FAMILY"
+      },
+      "synonyms": ["Spy x Family", "Spy Family", "SxF"],
+      "year": 2022,
+      "season": "SPRING",
+      "episodes": 12,
+      "format": "TV",
+      "studios": ["Wit Studio", "CloverWorks"],
+      "genres": ["Action", "Comedy", "Slice of Life", "Supernatural"],
+      "averageScore": 84,
+      "characters": [
+        { "name": "Anya Forger", "nativeName": "アーニャ・フォージャー", "role": "MAIN" },
+        { "name": "Loid Forger", "nativeName": "ロイド・フォージャー", "role": "MAIN" }
+      ],
+      "themes": {
+        "openings": [
+          { "slug": "OP1", "title": "Mixed Nuts", "artist": "Official HIGE DANdism" }
+        ],
+        "endings": [
+          { "slug": "ED1", "title": "Kigeki", "artist": "Gen Hoshino" }
+        ]
+      }
+    },
+    {
+      "id": 101348,
+      "malId": 37521,
+      "titles": {
+        "english": "Vinland Saga",
+        "romaji": "VINLAND SAGA",
+        "native": "ヴィンランド・サガ"
+      },
+      "synonyms": ["VS", "Vinland"],
+      "year": 2019,
+      "season": "SUMMER",
+      "episodes": 24,
+      "format": "TV",
+      "studios": ["Wit Studio"],
+      "genres": ["Action", "Adventure", "Drama"],
+      "averageScore": 87,
+      "characters": [
+        { "name": "Thorfinn", "nativeName": "トルフィン", "role": "MAIN" },
+        { "name": "Askeladd", "nativeName": "アシェラッド", "role": "MAIN" }
+      ],
+      "themes": {
+        "openings": [
+          { "slug": "OP1", "title": "MUKANJYO", "artist": "Survive Said The Prophet" }
+        ],
+        "endings": [
+          { "slug": "ED1", "title": "Torches", "artist": "Aimer" }
+        ]
+      }
+    },
+    {
+      "id": 120377,
+      "malId": 42310,
+      "titles": {
+        "english": "Cyberpunk: Edgerunners",
+        "romaji": "Cyberpunk: Edgerunners",
+        "native": "サイバーパンク エッジランナーズ"
+      },
+      "synonyms": ["Edgerunners", "Cyberpunk Edgerunners"],
+      "year": 2022,
+      "season": "FALL",
+      "episodes": 10,
+      "format": "ONA",
+      "studios": ["TRIGGER"],
+      "genres": ["Action", "Sci-Fi"],
+      "averageScore": 85,
+      "characters": [
+        { "name": "David Martinez", "nativeName": "デイビッド・マルティネス", "role": "MAIN" },
+        { "name": "Lucy", "nativeName": "ルーシー", "role": "MAIN" }
+      ],
+      "themes": {
+        "openings": [
+          { "slug": "OP1", "title": "This Fffire", "artist": "Franz Ferdinand" }
+        ],
+        "endings": [
+          { "slug": "ED1", "title": "Let You Down", "artist": "Dawid Podsiadlo" }
+        ]
+      }
+    },
+    {
+      "id": 21355,
+      "malId": 31240,
+      "titles": {
+        "english": "Re:ZERO -Starting Life in Another World-",
+        "romaji": "Re:Zero kara Hajimeru Isekai Seikatsu",
+        "native": "Re:ゼロから始める異世界生活"
+      },
+      "synonyms": ["ReZero", "Re:Zero", "Re Zero"],
+      "year": 2016,
+      "season": "SPRING",
+      "episodes": 25,
+      "format": "TV",
+      "studios": ["WHITE FOX"],
+      "genres": ["Action", "Adventure", "Drama", "Fantasy", "Psychological", "Thriller"],
+      "averageScore": 81,
+      "characters": [
+        { "name": "Subaru Natsuki", "nativeName": "ナツキ・スバル", "role": "MAIN" },
+        { "name": "Emilia", "nativeName": "エミリア", "role": "MAIN" },
+        { "name": "Rem", "nativeName": "レム", "role": "SUPPORTING" }
+      ],
+      "themes": {
+        "openings": [
+          { "slug": "OP1", "title": "Redo", "artist": "Konomi Suzuki" }
+        ],
+        "endings": [
+          { "slug": "ED1", "title": "STYX HELIX", "artist": "MYTH & ROID" }
+        ]
+      }
+    },
+    {
+      "id": 21202,
+      "malId": 30831,
+      "titles": {
+        "english": "KONOSUBA -God's blessing on this wonderful world!",
+        "romaji": "Kono Subarashii Sekai ni Shukufuku wo!",
+        "native": "この素晴らしい世界に祝福を！"
+      },
+      "synonyms": ["KonoSuba", "Konosuba"],
+      "year": 2016,
+      "season": "WINTER",
+      "episodes": 10,
+      "format": "TV",
+      "studios": ["Studio DEEN"],
+      "genres": ["Adventure", "Comedy", "Ecchi", "Fantasy"],
+      "averageScore": 79,
+      "characters": [
+        { "name": "Kazuma Satou", "nativeName": "佐藤和真", "role": "MAIN" },
+        { "name": "Aqua", "nativeName": "アクア", "role": "MAIN" },
+        { "name": "Megumin", "nativeName": "めぐみん", "role": "MAIN" }
+      ],
+      "themes": {
+        "openings": [
+          { "slug": "OP1", "title": "fantastic dreamer", "artist": "Machico" }
+        ],
+        "endings": [
+          { "slug": "ED1", "title": "Chiisana Boukensha", "artist": "Sora Amamiya, Rie Takahashi, Ai Kayano" }
+        ]
+      }
+    }
+  ]
+}
